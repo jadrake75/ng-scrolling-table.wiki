@@ -3,7 +3,7 @@
 
 For the future, Angular 2.0 will drastically change the interaction of existing components.  As such, the library should be positioned to better adapt to the 2.0 design principles.  Some suggestions include
 
-* Always favor declarative over imperative/programmatic handling. Try and avoid "model" knowledge in directives
+* Always favor declarative over imperative/programmatic handling. Try and avoid "model" knowledge in directives.  Favor the DOM as the source of record if possible.
 * Use events to trigger interaction between directives vs. direct calling.  Use a set of published "event names" to handle things like "selection", "sorting", "collapsing", "resizing" etc.
 * avoid the use of jQuery and Angular jqLite functionality.  jqLite is going away, and jQuery as a maintstream may follow in time.  the DOM methods should be sufficient on ever-green browsers
 * simplify defaults.  Curently when you add the table directive to get resizing and selection you have to implement additional directives.  this is wrong.  It should be implicit with an opt-out property/directive
