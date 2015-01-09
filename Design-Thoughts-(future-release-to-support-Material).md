@@ -19,7 +19,7 @@ The end goals should be maintained
 Core Features That Need to be Build / Maintained
 
 * Augment standard HTML tables elements
-* Tables should scroll vertically when placed within a confined space. 
+* Tables should scroll vertically when placed within a confined space with the headers been sticky
 * Provide modern look and feel table with appropriate styling of headers etc.
 * Support wrap-around text and flowing of column widths based on content.  Should not have to declare all the column widths!
 * Support resizing of columns (unless marked as fixed)
