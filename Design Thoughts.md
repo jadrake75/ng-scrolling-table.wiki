@@ -53,9 +53,19 @@ Example syntax or a cell.....
 Another approach could be to define a declarative construct as a peer to the table
 
 
-    &lt;table>
-      &lt;thead> ... &lt;/thead>
-      &lt;tbody>
-        &lt;tr>&lt;td>{{model.name}}&lt;/td>&lt;/tr>
-      &lt;/tbody>
-    &lt;/table>
+    <table id="table-123">
+      <thead> 
+         <tr>
+           <th>Name</th>
+           <th>Phone Number</th>
+         </tr>
+      </thead>
+      <tbody>
+        <tr><td>{{model.name}}</td></tr>
+        <tr><td>{{model.phoneNumber}}</td></tr>
+      </tbody>
+    </table>
+    <table-editor for="#table-123" edit-style="dbl-click">
+      <editor col="0" edit-template="templates/name-editor.html"></editor>
+      <editor col="Phone Number"><input type="text" value="{{model}}"/></editor>
+    </table-editor>
