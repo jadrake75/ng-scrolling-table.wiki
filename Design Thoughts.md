@@ -53,9 +53,9 @@ Example syntax or a cell.....
 Another approach could be to define a declarative construct as a peer to the table
 
 
-&lt;table>
-  &lt;thead> ... &lt;/thead>
-  &lt;tbody>
-    &lt;tr>&lt;td>{{model.name}}&lt;/td>&lt;/tr>
-   &lt;/tbody>
-&lt;/table>
+    &lt;table>
+      &lt;thead> ... &lt;/thead>
+      &lt;tbody>
+        &lt;tr>&lt;td>{{model.name}}&lt;/td>&lt;/tr>
+      &lt;/tbody>
+    &lt;/table>
