@@ -48,7 +48,7 @@ Some design thoughts:
 
 Example syntax or a cell.....
 
-<td editable="dbl-click" edit-template="templates/name-editor.html">{{model.name}}</td>
+    <td editable="dbl-click" edit-template="templates/name-editor.html">{{model.name}}</td>
 
 Another approach could be to define a declarative construct as a peer to the table
 
