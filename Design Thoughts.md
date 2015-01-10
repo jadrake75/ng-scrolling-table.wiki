@@ -45,4 +45,17 @@ Some design thoughts:
 * standard event names should be defined that can be used to process the edit completion. Another option would be some form of prototype interface that can be called on completion (or change) by the template.
 * one challenge is knowing when the edit values should be "persisted".  For example you could in theory update to model on the server after each cell update, however if the object does not exist (new row insertion) or has dependent model values (one value is only editable if another value is set to a value) then control over "when" a row is effectively changed needs to be made on a table by table basis.
 * for in-place edit, a directive should be used to modify the DOM of the cell to the "edit" mode.
- 
+
+Example syntax or a cell.....
+
+<td editable="dbl-click" edit-template="templates/name-editor.html">{{model.name}}</td>
+
+Another approach could be to define a declarative construct as a peer to the table
+
+
+<table>
+  <thead> ... </thead>
+  <tbody>
+    <tr><td>{{model.name}}</td></tr>
+   </tbody>
+</table>
