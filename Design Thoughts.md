@@ -31,3 +31,18 @@ Core Features That Need to be Build / Maintained
 * Support the ability to support single or multi-line selection
 * Support the ability to gracefully handle empty tables while still restricting "some" screen real-estate
 * Performant in tracking changes to rows (modification, inserts and deletes)
+
+## Editable Tables
+
+Editable content in tables is effective in many ways.  We also want to leverage declarative markup without a lot of programmatic JS being needed.  For simple text/number/Boolean model values a basic editor can be used with the model expression.  However this would only work for simple expressions that are rendering of plain text model values (for example {{model.name}}).  For expressions that involve more complex interaction or functions determination over the model to update can not be implied by the expression.  As well, the rendered value may not represent the model's true value (an example would be a country column.  The name may be shown, but the editor may need to pick from a list of countries since the country in the model is an ID value.)
+
+Some design thoughts:
+
+* Not all values in a row will be editable.  
+* Editing may involve "in-place" editing, firing an edit event that causes a component to be enabled and focused, or even open a popup.  These interactions will be left for the user of the library to implement.  The library should only enable the firing of an event with the row model and column identifier (as well as the read-only rendered value) and in-place editing.
+* trigging the edit can be done by single click (excel like functionality), double click or right-click menu selection.  The right-click is beyond the scope of the library currently, however the table/edit "watcher" of the table should be able to respond to an event to edit a "row" and "cell/column"
+* ideally editors should be markup either in a template or in the page (but hidden) and "cloned" with the row model (and other information) to support editing the cell.
+* standard event names should be defined that can be used to process the edit completion. Another option would be some form of prototype interface that can be called on completion (or change) by the template.
+* one challenge is knowing when the edit values should be "persisted".  For example you could in theory update to model on the server after each cell update, however if the object does not exist (new row insertion) or has dependent model values (one value is only editable if another value is set to a value) then control over "when" a row is effectively changed needs to be made on a table by table basis.
+* for in-place edit, a directive should be used to modify the DOM of the cell to the "edit" mode.
+ 
