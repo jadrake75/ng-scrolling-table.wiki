@@ -18,7 +18,7 @@ Design Thoughts
 
      &lt;/cell-editor>
 
-     &lt;table ng-scrolling-table contenteditable="true"&gt;
+       &lt;table ng-scrolling-table contenteditable="true"&gt;
 
        &lt;thead>
 
