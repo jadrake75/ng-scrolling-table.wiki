@@ -43,6 +43,8 @@ In this example, the price column is not editable, and the purchased column uses
   * For custom editors, emitting the "edit-complete" will be used to signal the table that the edit is done and the table will emit the model-updated event and replace the DOM content with the proper content.
 
 
+
+
 **Future Options**
 
   * Supporting simple column editors for number, boolean, currencies etc.
