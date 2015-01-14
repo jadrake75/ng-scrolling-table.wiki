@@ -12,15 +12,25 @@ Design Thoughts
   * Support contenteditable="false" on a cell to disable editing of that cell (either programmatically or declaratively)
   * Provide a cell-editor attribute that can have a name that will correspond to the cell-editors element.  This might look like the following:
 
-    > <cell-editors>
->       <cell-editor name="dateeditor" templateUrl="/views/templates/date-editor.html"></cell-editor>
->     </cell-editor>
->     &lt;table ng-scrolling-table contenteditable="true"&gt;
->       &lt;thead>
->         <tr><th>Purchase Date&lt;/th>&lt;/tr>
->       &lt;/thead>
->       &lt;tobdy>
->         &lt;tr>&lt;td cell-editor="dateeditor">{{formatDate(model.purchased)}}&lt;/td>&lt;/tr>
->       &lt;/tbody>
->      &lt;/table&gt;
+     &lt;cell-editors>
+
+       &lt;cell-editor name="dateeditor" templateUrl="/views/templates/date-editor.html">&lt;/cell-editor>
+
+     &lt;/cell-editor>
+
+     &lt;table ng-scrolling-table contenteditable="true"&gt;
+
+       &lt;thead>
+
+         &lt;tr>&lt;th>Purchase Date&lt;/th>&lt;/tr>
+
+       &lt;/thead>
+
+       &lt;tobdy>
+
+         &lt;tr>&lt;td cell-editor="dateeditor">{{formatDate(model.purchased)}}&lt;/td>&lt;/tr>
+
+       &lt;/tbody>
+
+      &lt;/table&gt;
 
