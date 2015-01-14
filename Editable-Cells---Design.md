@@ -15,12 +15,12 @@ Design Thoughts
     <cell-editors>
       <cell-editor name="dateeditor" templateUrl="/views/templates/date-editor.html"></cell-editor>
     </cell-editor>
-    <table ng-scrolling-table contenteditable="true">
+    &lt;table ng-scrolling-table contenteditable="true"&gt;
       <thead>
         <tr><th>Purchase Date</th></tr>
       </thead>
       <tobdy>
         <tr><td cell-editor="dateeditor">{{formatDate(model.purchased)}}</td></tr>
       </tbody>
-     </table>
+     &lt;/table&gt;
 
