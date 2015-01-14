@@ -26,7 +26,7 @@ Design Thoughts
 
        &lt;/thead>
 
-       &lt;tobdy>
+       &lt;tbody>
 
          &lt;tr>&lt;td cell-editor="dateeditor">{{formatDate(model.purchased)}}&lt;/td>&lt;/tr>
 
