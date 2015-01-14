@@ -20,14 +20,14 @@ Design Thoughts
 				<tr>
 					<th>Purchased</th>
 					<th>Price</th>
-                                        <th>Comments</th>
+					<th>Comments</th>
 				</tr>
 			</thead>
 			<tbody>
 				<tr ng-repeat="item in data">
 					<td cell-editor="datepicker">{{formatDate(item.purchased)}}</td>
 					<td contenteditable="false">{{item.price}}</td>
-                                        <td>{{item.comments}}</td>
+					<td>{{item.comments}}</td>
 				</tr>
 			</tbody>
 		</table>
