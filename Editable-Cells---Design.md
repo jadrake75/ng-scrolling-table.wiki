@@ -8,8 +8,8 @@ Goals
   * Ability to user a declarative reference to a custom cell editor
 
 Design Thoughts
-  * Use the contenteditable="true" attribute to declare a table is editable.  Already, the table headers will disallow inplace editing of header titles.
-  * Support contenteditable="false" on a cell to disable editing of that cell (either programmatically or declaratively)
+  * Use the contenteditable="true" attribute to declare a table is editable.  Already, the table headers will disallow inplace editing of header titles. (see update below)
+  * Support contenteditable="false" on a cell to disable editing of that cell (either programmatically or declaratively) (see update below)
   * Provide a cell-editor attribute that can have a name that will correspond to the cell-editors element.  This might look like the following:
 
 		<cell-editors>
@@ -41,6 +41,8 @@ In this example, the price column is not editable, and the purchased column uses
   * Hitting ENTER or TAB or clicking off the editor will complete the edit session and revert the TD element back to its read-only render state with the updated model data rendered.
   * For the simple editor on blur will automatically update the model (via angular binding) and an event "model-updated" will be raised so that the UX can take appropriate action (to save the model etc.).  The model object should be passed with the event, along with the table ID (and possibly some other information)
   * For custom editors, emitting the "edit-complete" will be used to signal the table that the edit is done and the table will emit the model-updated event and replace the DOM content with the proper content.
+
+**Update on contenteditable** - the contenteditable only works on the TD elements with a click listener.  One concern is the risk of browser conflict in handling of content editing actions.  It may be advisable to introduce a new directive "editable" in place of contenteditable to avoid such a conflict.  The added benefit is we could trigger editing on double-click vs. single-click for example.
 
 
 
