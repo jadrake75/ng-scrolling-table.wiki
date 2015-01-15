@@ -42,8 +42,6 @@ In this example, the price column is not editable, and the purchased column uses
   * For the simple editor on blur will automatically update the model (via angular binding) and an event "model-updated" will be raised so that the UX can take appropriate action (to save the model etc.).  The model object should be passed with the event, along with the table ID (and possibly some other information)
   * For custom editors, emitting the "edit-complete" will be used to signal the table that the edit is done and the table will emit the model-updated event and replace the DOM content with the proper content.
 
-**Update on contenteditable** - the contenteditable only works on the TD elements with a click listener.  One concern is the risk of browser conflict in handling of content editing actions.  It may be advisable to introduce a new directive "editable" in place of contenteditable to avoid such a conflict.  The added benefit is we could trigger editing on double-click vs. single-click for example.
-
 
 
 
@@ -51,3 +49,8 @@ In this example, the price column is not editable, and the purchased column uses
 
   * Supporting simple column editors for number, boolean, currencies etc.
   * Look into HTML-5 "template" for referencing of the cell-editors.
+
+
+
+
+**Update on contenteditable** - the contenteditable only works on the TD elements with a click listener.  One concern is the risk of browser conflict in handling of content editing actions.  It may be advisable to introduce a new directive "editable" in place of contenteditable to avoid such a conflict.  The added benefit is we could trigger editing on double-click vs. single-click for example.
